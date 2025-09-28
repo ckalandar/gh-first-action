@@ -8,3 +8,7 @@ jobs:
         run: echo "Hello World"
       - name: print goodbye
         run: echo "GoodBye!"
+      - name: run multi-line commands
+        run: |
+          echo "First command"
+          echo "Second command"
